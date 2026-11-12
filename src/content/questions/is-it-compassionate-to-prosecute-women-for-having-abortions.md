@@ -35,7 +35,7 @@ Yes, and we encourage you to study and understand the longer explanation given.
 
 Yes. However, in order understand this, we must understand the nature of that goal, and the foundation of it. We must begin, therefore, with what God has said.
 
-Exodus 20:13 clearly states, "You shall not murder." God Himself had already given the punishment for murder, namely, the death penalty, in Genesis 9:6, and Romans 13:3-4 makes especially clear that this is not only appropriate, but the undeniable responsibility of the governing authorities. The answer to the question above is illuminated, when we begin with the foundational question: "Is God, who instituted the death penalty for all murderers, a compassionate God?" The answer to this question is most certainly that He is, and the whole of His law, therefore, is in keeping with His character.Â 
+Exodus 20:13 clearly states, "You shall not murder." God Himself had already given the punishment for murder, namely, the death penalty, in Genesis 9:6, and Romans 13:3-4 makes especially clear that this is not only appropriate, but the undeniable responsibility of the governing authorities. The answer to the question above is illuminated, when we begin with the foundational question: "Is God, who instituted the death penalty for all murderers, a compassionate God?" The answer to this question is most certainly that He is, and the whole of His law, therefore, is in keeping with His character.
 
 That said, there are four more ways in which we, even by human reasoning, based in Scripture, can see how it is that it will be compassionate to prosecute women for having abortions.
 
