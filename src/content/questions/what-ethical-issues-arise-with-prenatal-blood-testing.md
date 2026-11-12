@@ -19,4 +19,4 @@ relatedAnswers:
   - what-about-ectopic-pregnancy
 ---
 
-Prenatal blood tests can be helpful for care but are often used to target children for abortion. The information gained must be stewarded for the child’s good, not destruction. Couples should reject any counsel that treats disability as a death sentence and seek physicians who honor life at every stage.
+Prenatal blood tests can be helpful for care but are often used to target children for abortion. The information gained must be stewarded for the child’s good, not destruction. Couples should reject any counsel that treats disability as a death sentence and seek physicians who honor life at every stage. Every child is knit together by God in the womb (Psalm 139:13), including children with disabilities (Exodus 4:11).

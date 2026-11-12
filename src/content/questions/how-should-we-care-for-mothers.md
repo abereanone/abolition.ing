@@ -20,11 +20,9 @@ relatedAnswers:
   - how-should-christians-respond-to-prenatal-disability-diagnoses
 ---
 
-We begin by reminding them that the God who sees Hagar also sees them. We speak plainly about the value of their child while offering tangible help, local church support, and gospel hope.
+We begin by reminding them that the God who sees Hagar also sees them (Genesis 16:13). We speak plainly about the value of their child while offering tangible help, local church support, and gospel hope.
 
 <!-- LONG_ANSWER -->
-
-# Extended Explanation: Caring for Mothers
 
 A robust abolitionist response includes:
 
@@ -34,6 +32,6 @@ A robust abolitionist response includes:
 
 - **Protection**: Advocate for laws that defend both mother and child.
 
-- **Proclamation**: Share the gospel that calls all of us to repentance and offers rest in Christ. Matthew 28:19
+- **Proclamation**: Share the gospel that calls all of us to repentance and offers rest in Christ (Matthew 11:28).
 
 When we walk with mothers, meeting needs while declaring truth, we display the justice and mercy of Christ.

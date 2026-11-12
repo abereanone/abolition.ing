@@ -19,4 +19,4 @@ relatedAnswers:
   - how-should-christians-interpret-exodus-21-in-the-abortion-debate
 ---
 
-Modern embryology recognizes that human life begins at fertilization, when a distinct DNA code is formed. Ultrasound imagery, fetal heartbeat detection, and pain-response studies all reveal an active, developing child rather than impersonal tissue. Science therefore confirms what Scripture declares—that every preborn child is a human neighbor worthy of protection.
+Modern embryology recognizes that human life begins at fertilization, when a distinct DNA code is formed. Ultrasound imagery, fetal heartbeat detection, and pain-response studies all reveal an active, developing child rather than impersonal tissue. Science therefore confirms what Scripture declares—that every preborn child is a human neighbor worthy of protection. God formed and knew us before we were born (Jeremiah 1:5; Psalm 139:13).

@@ -20,4 +20,4 @@ relatedAnswers:
   - how-can-christian-businesses-stand-against-abortion-mandates
 ---
 
-Both state and federal spheres are accountable to God. Pursue abolition wherever jurisdiction allows: press your state to enact equal protection now, and urge federal authorities to uphold justice nationally. Reject delay framed as strategy; partiality is sin. We labor on all fronts, trusting Christ to honor faithfulness more than political calculus.
+Both state and federal spheres are accountable to God. Pursue abolition wherever jurisdiction allows: press your state to enact equal protection now, and urge federal authorities to uphold justice nationally. Reject delay framed as strategy; partiality is sin. We labor on all fronts, trusting Christ to honor faithfulness more than political calculus. God's standard for every jurisdiction is the same: show no partiality in judging (Deuteronomy 1:17), and rescue those being led away to death (Proverbs 24:11).

@@ -19,4 +19,4 @@ relatedAnswers:
   - should-christians-use-graphic-imagery-in-abolition-outreach
 ---
 
-The early church uniformly condemned abortion. The Didache called it murder; Athanasius, Tertullian, and Basil spoke likewise. Believers rescued exposed infants and opposed child-killing as a fruit of the gospel ethic. Historic Christianity aligns with Scripture: the church must protect preborn children and oppose this bloodshed.
+The early church uniformly condemned abortion. The Didache called it murder; Athenagoras, Tertullian, and Basil spoke likewise. Believers rescued exposed infants and opposed child-killing as a fruit of the gospel ethic. Historic Christianity aligns with Scripture: the church must protect preborn children and oppose this bloodshed. Their witness echoed Scripture: God knits children together in the womb (Psalm 139:13), and He forbids murder (Exodus 20:13).
