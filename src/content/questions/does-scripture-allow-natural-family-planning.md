@@ -24,8 +24,6 @@ relatedAnswers:
 
 <!-- LONG_ANSWER -->
 
-That’s a thoughtful and important question, because it touches on how Christian couples should think about marriage, fruitfulness, and stewardship of life before God.
-
 Scripture never commands every married couple to conceive as quickly or as frequently as biologically possible, but it **does** clearly present children as a *blessing* and fruitfulness as the normal design of marriage (Genesis 1:28; Psalm 127:3–5). The 1689 London Baptist Confession (Chapter 25, *Of Marriage*) reflects this: marriage is “for the mutual help of husband and wife,” and for the “increase of mankind with a legitimate issue.” In other words, childbearing is one of marriage’s natural and God-ordained purposes.
 
 So, can a couple delay pregnancy through natural means such as observing fertility cycles? Possibly—but only if their motives and circumstances are **righteous and temporary**, not selfish or worldly. For example, there may be legitimate reasons of health, recovery after childbirth, or extraordinary hardship that call for delaying conception for a season. Yet these decisions must always be made:

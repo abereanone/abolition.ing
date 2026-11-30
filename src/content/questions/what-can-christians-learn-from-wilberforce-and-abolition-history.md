@@ -20,4 +20,4 @@ relatedAnswers:
   - how-can-youth-be-discipled-for-abolition
 ---
 
-Wilberforce modeled patient, principled persistence against entrenched evil. He paired legislative labor with mercy to the oppressed and unwavering conviction rooted in the gospel. Christians today should imitate his refusal to compromise, his coalition-building, and his confidence that Christ’s kingdom advances through truth and love.
+Wilberforce modeled patient, principled persistence against entrenched evil. He paired legislative labor with mercy to the oppressed and unwavering conviction rooted in the gospel. Christians today should imitate his refusal to compromise, his coalition-building, and his confidence that Christ’s kingdom advances through truth and love. "Let us not grow weary in well-doing, for in due time we will reap a harvest if we do not give up" (Galatians 6:9).

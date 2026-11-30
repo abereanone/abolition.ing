@@ -18,4 +18,4 @@ relatedAnswers:
   - how-should-christians-view-dignity-for-fetal-remains
 ---
 
-Churches must lead with the gospel, assuring repentant parents that Christ’s blood truly cleanses every sin. Pair that hope with patient discipleship, biblical counseling, and intergenerational fellowship that refuses to stigmatize the forgiven. As the body bears their burdens, the repentant can heal, testify, and join the mission to protect other families.
+Churches must lead with the gospel, assuring repentant parents that Christ’s blood truly cleanses every sin. Pair that hope with patient discipleship, biblical counseling, and intergenerational fellowship that refuses to stigmatize the forgiven. As the body bears their burdens, the repentant can heal, testify, and join the mission to protect other families. "The blood of Jesus His Son cleanses us from all sin" (1 John 1:7), and sins like scarlet are made white as snow (Isaiah 1:18).

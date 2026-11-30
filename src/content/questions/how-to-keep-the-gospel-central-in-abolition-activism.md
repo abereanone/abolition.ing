@@ -19,4 +19,4 @@ relatedAnswers:
   - how-do-i-respond-when-someone-asks-me-about-sex-trafficked-children
 ---
 
-Without the gospel, activism becomes anger or self-righteousness. Keep Christ crucified and risen at the center: preach repentance and faith, confess your own sins, and extend mercy to all involved in abortion. Let activism flow from worship and love for Christ, so your labor is in the Lord and not in the flesh.
+Without the gospel, activism becomes anger or self-righteousness. Keep Christ crucified and risen at the center: preach repentance and faith, confess your own sins, and extend mercy to all involved in abortion. Let activism flow from worship and love for Christ, so your labor is in the Lord and not in the flesh. Paul resolved to know nothing "except Jesus Christ and Him crucified" (1 Corinthians 2:2), and labor done in the Lord is not in vain (1 Corinthians 15:58).

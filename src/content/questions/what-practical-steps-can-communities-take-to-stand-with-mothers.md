@@ -19,4 +19,4 @@ relatedAnswers:
   - how-should-christians-respond-to-prenatal-disability-diagnoses
 ---
 
-Communities can build coalitions of churches, crisis-pregnancy workers, medical professionals, and mentors who respond the moment a mother asks for help. Provide housing, childcare, legal aid, and job pathways so she never feels cornered by fear. When neighbors show up with tangible love, abortion becomes unthinkable and families thrive.
+Communities can build coalitions of churches, crisis-pregnancy workers, medical professionals, and mentors who respond the moment a mother asks for help. Provide housing, childcare, legal aid, and job pathways so she never feels cornered by fear. When neighbors show up with tangible love, abortion becomes unthinkable and families thrive. Love shows itself "in action and truth" (1 John 3:18), caring for those in distress (James 1:27).
