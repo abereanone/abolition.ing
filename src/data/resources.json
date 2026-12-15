@@ -131,5 +131,41 @@
     "title": "Website",
     "bio": "Easily read, study and compare reformed confessions, reverse lookup scripture, and read the Bible online for FREE.",
     "sortOrder": 20
+  },
+  {
+    "id": "usa",
+    "logo": "/images/resources/usa.png",
+    "name": "A Patriot's Catechism",
+    "url": "https://usa.catechize.ing/",
+    "title": "Site",
+    "bio": "Questions and answers about the United States Constitution.",
+    "sortOrder": 21
+  },
+  {
+    "id": "suffering",
+    "logo": "/images/resources/suffering.png",
+    "name": "Catechism of Suffering",
+    "url": "https://suffering.catechize.ing/",
+    "title": "Site",
+    "bio": "Sixty questions and answers on affliction by Matthew Statler, pastor and biblical counselor.",
+    "sortOrder": 22
+  },
+  {
+    "id": "biblicalcounsel",
+    "logo": "/images/resources/biblicalcounsel.png",
+    "name": "Biblical Counseling",
+    "url": "https://biblicalcounsel.ing/",
+    "title": "Site",
+    "bio": "Questions and answers on counseling from the sufficient Word of God.",
+    "sortOrder": 23
+  },
+  {
+    "id": "dorean",
+    "logo": "/images/resources/dorean.png",
+    "name": "dorean.ing",
+    "url": "https://dorean.ing/",
+    "title": "Site",
+    "bio": "Questions and answers on why ministry should be supported, not sold.",
+    "sortOrder": 24
   }
 ]
